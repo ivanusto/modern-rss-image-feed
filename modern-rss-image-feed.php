@@ -2,7 +2,7 @@
 /*
 Plugin Name: Modern RSS Image Feed
 Description: Add modern image formats (WebP, AVIF) support to RSS feeds with fallbacks
-Version: 1.2.1
+Version: 1.2.2
 Author: Ivan Lin
 License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -59,7 +59,7 @@ function modern_rss_add_image_meta() {
 
     printf(
         "%s<media:content url='%s' type='%s' width='%s' height='%s' medium='image'>\n",
-        $indent,
+        esc_html($indent),
         esc_url($url),
         esc_attr($mime_type),
         esc_attr($width),
@@ -68,22 +68,22 @@ function modern_rss_add_image_meta() {
 
     $alt_text = get_post_meta($thumbnail_id, '_wp_attachment_image_alt', true);
     if ($alt_text) {
-        printf("%s\t<media:title type='plain'>%s</media:title>\n", $indent, esc_html($alt_text));
+        printf("%s\t<media:title type='plain'>%s</media:title>\n", esc_html($indent), esc_html($alt_text));
     }
 
     $attachment = get_post($thumbnail_id);
     if ($attachment && !empty($attachment->post_content)) {
-        printf("%s\t<media:description type='plain'>%s</media:description>\n", $indent, esc_html($attachment->post_content));
+        printf("%s\t<media:description type='plain'>%s</media:description>\n", esc_html($indent), esc_html($attachment->post_content));
     }
 
-    printf("%s</media:content>\n", $indent);
+    printf("%s</media:content>\n", esc_html($indent));
 
     foreach ($alternates as $format => $modern_url) {
         printf(
             "%s<media:content url='%s' type='image/%s' width='%s' height='%s' medium='image' />\n",
-            $indent,
+            esc_html($indent),
             esc_url($modern_url),
-            $format,
+            esc_attr($format),
             esc_attr($width),
             esc_attr($height)
         );

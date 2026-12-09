@@ -4,7 +4,7 @@
 
 Add modern image formats (WebP, AVIF) support to WordPress RSS feeds using Media RSS (`<media:content>`) tags, automatically wrapped in standard `<media:group>` tags to ensure compatibility and prevent duplicate image display in feed readers.
 
-![Version](https://img.shields.io/badge/version-1.2.1-blue) ![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.0%2B-777bb4) ![License](https://img.shields.io/badge/license-Apache--2.0-green)
+![Version](https://img.shields.io/badge/version-1.2.2-blue) ![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.0%2B-777bb4) ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-green)
 
 ---
 
@@ -23,10 +23,10 @@ Add modern image formats (WebP, AVIF) support to WordPress RSS feeds using Media
 This plugin is a standalone companion in the **Omni Webmaster & SEO Suite** ecosystem. 
 
 If you are looking for an all-in-one performance and SEO toolkit, consider using:
-- **[Omni Webmaster & SEO Suite](https://github.com/ivanusto/omni-webmaster-seo-suite)** — A comprehensive suite that consolidates advanced RSS controls, HTML head cleanup, robots customization, comment disabling, selective thumbnail pruning, Google Translate URL slug conversion, and Meta Pixel tracking into a single unified settings panel.
+- **[Omni Webmaster & SEO Suite](https://github.com/ivanusto/omni-webmaster-seo-suite)**: A comprehensive suite that consolidates advanced RSS controls, HTML head cleanup, robots customization, comment disabling, selective thumbnail pruning, Google Translate URL slug conversion, and Meta Pixel tracking into a single unified settings panel.
 
 Other standalone modules in the ecosystem:
-- **[smart-file-renamer](https://github.com/ivanusto/smart-file-renamer)** — Automatically rename uploaded files containing accents and special characters into clean, SEO-friendly names.
+- **[smart-file-renamer](https://github.com/ivanusto/smart-file-renamer)**: Automatically rename uploaded files containing accents and special characters into clean, SEO-friendly names.
 
 ---
 

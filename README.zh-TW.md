@@ -4,7 +4,7 @@
 
 透過 Media RSS (`<media:content>`) 標籤為 WordPress RSS 訂閱源提供現代圖片格式（WebP、AVIF）支援，並自動包裝於標準的 `<media:group>` 標籤中，以確保相容性並防止 RSS 閱讀器顯示重複的圖片。
 
-![Version](https://img.shields.io/badge/version-1.2.1-blue) ![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.0%2B-777bb4) ![License](https://img.shields.io/badge/license-Apache--2.0-green)
+![Version](https://img.shields.io/badge/version-1.2.2-blue) ![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.0%2B-777bb4) ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-green)
 
 ---
 
@@ -23,10 +23,10 @@
 本外掛是 **Omni Webmaster & SEO Suite** 生態系統中的獨立組件。
 
 如果您需要更完整的網站效能與 SEO 站長工具，推薦使用：
-- **[Omni Webmaster & SEO Suite](https://github.com/ivanusto/omni-webmaster-seo-suite)** — 整合了進階 RSS 控制、HTML head 清理、Robots Meta 客製化、全面停用留言、選擇性縮圖停用與清理、Google 翻譯中文標題轉英文網址以及 Meta Pixel 追蹤的完整整合外掛。
+- **[Omni Webmaster & SEO Suite](https://github.com/ivanusto/omni-webmaster-seo-suite)**：整合了進階 RSS 控制、HTML head 清理、Robots Meta 客製化、全面停用留言、選擇性縮圖停用與清理、Google 翻譯中文標題轉英文網址以及 Meta Pixel 追蹤的完整整合外掛。
 
 生態系統中的其他獨立外掛：
-- **[smart-file-renamer](https://github.com/ivanusto/smart-file-renamer)** — 圖片與檔案上傳時自動將變音符號及特殊字元轉換為乾淨的 SEO 友善檔名。
+- **[smart-file-renamer](https://github.com/ivanusto/smart-file-renamer)**：圖片與檔案上傳時自動將變音符號及特殊字元轉換為乾淨的 SEO 友善檔名。
 
 ---
 
@@ -48,4 +48,4 @@
 
 ## 授權條款
 
-本專案採用 Apache License 2.0 授權。詳細資訊請參閱 [LICENSE](LICENSE) 檔案或程式碼頂部說明。
+本專案採用 GPL-2.0 或更新版本授權。詳細資訊請參閱 [LICENSE](LICENSE) 檔案或程式碼頂部說明。

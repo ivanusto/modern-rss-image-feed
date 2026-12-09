@@ -2,11 +2,11 @@
 Contributors: ivanlin
 Tags: rss, feed, webp, avif, images
 Requires at least: 5.0
-Tested up to: 6.7.1
-Stable tag: 1.2.1
+Tested up to: 7.2
+Stable tag: 1.2.2
 Requires PHP: 7.0
-License: Apache-2.0
-License URI: http://www.apache.org/licenses/LICENSE-2.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Add modern image formats support to WordPress RSS feeds with media:content tags.
 
@@ -39,8 +39,13 @@ Yes, it seamlessly integrates with existing WordPress RSS feeds.
 Yes, it includes iTunes image tag support for podcast feeds.
 
 == Changelog ==
+= 1.2.2 =
+* Tested up to WordPress 7.2.
+* Escape every value written into the feed, including the indentation and the image format name, as WordPress coding standards require. The feed output is unchanged.
+* Fix: the readme declares the same license as the plugin and LICENSE file (GPLv2 or later).
+
 = 1.2.1 =
-* Fix: only wrap images in media:group when multiple formats exist — the unconditional wrapper (introduced in 1.2.0) hid the featured image from feed consumers that read media:content as a direct child of item.
+* Fix: only wrap images in media:group when multiple formats exist: the unconditional wrapper (introduced in 1.2.0) hid the featured image from feed consumers that read media:content as a direct child of item.
 * Added media:thumbnail tag for broader compatibility with feed aggregators.
 * Fix: derive the media:content mime type from the actual file URL instead of the attachment record, which can be stale after WebP/AVIF conversion.
 
